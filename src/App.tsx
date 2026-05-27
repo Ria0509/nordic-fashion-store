@@ -1,9 +1,11 @@
+import { Navbar } from "./components/NavBar";
+import HomePage from "./pages/HomePage";
+
 function App() {
   return (
-    <div className="flex min-h-screen items-center justify-center">
-      <h1 className="text-4xl font-bold text-slate-800">
-        Nordic Fashion Store
-      </h1>
+    <div className="min-h-screen bg-slate-50">
+      <Navbar />
+      <HomePage />
     </div>
   );
 }
