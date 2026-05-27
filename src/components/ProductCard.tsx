@@ -1,5 +1,6 @@
 import type { Product } from "../types/product";
 import { useCartStore } from "../store/cartStore";
+import { Link } from "react-router-dom";
 
 type Props = {
   product: Product;
@@ -9,6 +10,7 @@ export const ProductCard = ({ product }: Props) => {
   const addToCart = useCartStore((state) => state.addToCart);
 
   return (
+    <Link to={`/product/${product.id}`}>
     <div className="group rounded-2xl bg-white p-4 shadow transition hover:shadow-lg">
       
       <div className="overflow-hidden rounded-xl">
@@ -40,5 +42,6 @@ export const ProductCard = ({ product }: Props) => {
         Add to Cart
       </button>
     </div>
+    </Link>
   );
 };
